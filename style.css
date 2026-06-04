@@ -1,0 +1,190 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+}
+
+header{
+    background:#111;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 60px;
+}
+
+.logo{
+    color:#d89a4d;
+    font-size:28px;
+    font-style:italic;
+    font-weight:bold;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:40px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+}
+
+.hero{
+    height:400px;
+    background:url("https://imgs.search.brave.com/gCUM_Oz_PeF-Ntgbsqo4mcy1hcdHTs8AcTIBygntkME/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9kb21p/bmljYWdvdXJtZXQu/Y29tL3dwLWNvbnRl/bnQvdXBsb2Fkcy8y/MDIwLzA3L0dyaWxs/ZWQtb2N0b3B1cy0x/MDI0eDgzMC5qcGc");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    align-items:center;
+    padding-left:70px;
+    color:white;
+}
+
+.hero-content h1{
+    font-size:70px;
+    font-weight:bold;
+}
+
+.hero-content h2{
+    color:#d89a4d;
+    font-style:italic;
+    margin:10px 0;
+}
+
+.hero-content p{
+    font-size:20px;
+    margin-bottom:20px;
+}
+
+.btn{
+    background:#f0a13d;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.about{
+    background:white;
+    padding:50px;
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    text-align:center;
+}
+
+.about img{
+    width:300px;
+    height:180px;
+    border-radius:10px;
+}
+
+.about-text{
+    width:40%;
+}
+
+.about-text h2{
+    font-size:35px;
+    margin-bottom:15px;
+}
+
+.menu{
+    background:white;
+    padding:40px;
+    text-align:center;
+}
+
+.menu h2{
+    font-size:35px;
+    margin-bottom:30px;
+}
+
+.menu-items{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+}
+
+.card{
+    width:250px;
+}
+
+.card img{
+    width:100%;
+    height:170px;
+    border-radius:10px;
+}
+
+.card h3{
+    margin-top:10px;
+}
+
+.card p{
+    margin:10px 0;
+    font-size:20px;
+}
+
+.booking{
+    background:white;
+    padding:50px;
+    text-align:center;
+}
+
+.booking h2{
+    font-size:35px;
+    margin-bottom:30px;
+}
+
+form{
+    width:80%;
+    margin:auto;
+}
+
+.row{
+    display:flex;
+    gap:20px;
+    margin-bottom:15px;
+}
+
+input,
+textarea{
+    width:100%;
+    padding:12px;
+    border:1px solid #ccc;
+}
+
+textarea{
+    height:100px;
+}
+
+.submit-btn{
+    background:#f0a13d;
+    color:white;
+    border:none;
+    padding:12px 35px;
+    cursor:pointer;
+}
+
+footer{
+    background:#111;
+    color:white;
+    padding:20px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.social a{
+    color:white;
+    text-decoration:none;
+    margin-left:15px;
+}
